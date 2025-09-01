@@ -1,0 +1,163 @@
+/* Hacker-Chic (Purple/Pink) — minimal, sleek, pro */
+
+:root {
+  /* Base palette (you can tweak just these) */
+  --hc-bg: #0f0b13;            /* page background (near-black plum) */
+  --hc-surface: #15101d;       /* cards/panels */
+  --hc-topbar: #0b0810;        /* darker top bar in same family */
+  --hc-primary: #8a5cff;       /* electric purple */
+  --hc-primary-600: #6f46d9;
+  --hc-primary-700: #5a37b3;
+  --hc-accent: #ff4fbf;        /* neon pink accent */
+  --hc-accent-600: #e045a9;
+  --hc-text: #eae6f7;          /* high-contrast text */
+  --hc-text-dim: #c7bedf;
+  --hc-border: #2a2135;
+  --hc-code-bg: #120e19;       /* code blocks */
+  --hc-code-border: #2a203d;
+  --hc-inline-code-bg: #1b1327;
+  --hc-inline-code: #ff77d2;
+  --hc-link: #caa6ff;
+  --hc-link-hover: #ff7ad6;
+  --hc-success: #9bffea;
+  --hc-warning: #ffd480;
+  --hc-danger: #ff8aa8;
+}
+
+/* Page + typography */
+:root,
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: var(--hc-bg);
+  --md-default-fg-color: var(--hc-text);
+  --md-default-fg-color--light: var(--hc-text-dim);
+  --md-typeset-a-color: var(--hc-link);
+  --md-typeset-color: var(--hc-text);
+  --md-code-bg-color: var(--hc-code-bg);
+  --md-code-fg-color: #e6dcff;
+  --md-accent-fg-color: var(--hc-accent);
+  --md-primary-fg-color: var(--hc-primary);
+  --md-primary-fg-color--dark: var(--hc-primary-600);
+  --md-primary-bg-color: var(--hc-bg);
+}
+
+/* Top bar (header) — darker shade in same palette */
+.md-header {
+  background: var(--hc-topbar) !important;
+  border-bottom: 1px solid var(--hc-border);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+/* Sidebar / nav */
+.md-sidebar,
+.md-nav,
+.md-nav__inner {
+  background: var(--hc-surface);
+}
+
+.md-nav__title,
+.md-nav__link {
+  color: var(--hc-text-dim);
+}
+
+.md-nav__link:hover,
+.md-nav__link--active {
+  color: var(--hc-text);
+}
+
+/* Main content cards feel */
+.md-content {
+  background: var(--hc-bg);
+}
+
+.md-typeset {
+  color: var(--hc-text);
+}
+
+/* Links */
+.md-typeset a:hover {
+  color: var(--hc-link-hover);
+  text-decoration-color: var(--hc-link-hover);
+}
+
+/* Code blocks */
+.md-typeset pre > code {
+  border: 1px solid var(--hc-code-border);
+  border-radius: 10px;
+}
+
+/* Inline code */
+.md-typeset code {
+  background: var(--hc-inline-code-bg);
+  color: var(--hc-inline-code);
+  border-radius: 6px;
+  padding: 0.15em 0.35em;
+  border: 1px solid var(--hc-code-border);
+}
+
+/* Admonitions */
+.md-typeset .admonition,
+.md-typeset details {
+  border: 1px solid var(--hc-border);
+  background: var(--hc-surface);
+  border-left: 3px solid var(--hc-primary);
+}
+
+.md-typeset .admonition.tip {
+  border-left-color: var(--hc-success);
+}
+.md-typeset .admonition.warning {
+  border-left-color: var(--hc-warning);
+}
+.md-typeset .admonition.danger {
+  border-left-color: var(--hc-danger);
+}
+
+/* Buttons & badges (utility classes) */
+.hc-button {
+  display: inline-block;
+  padding: 0.55rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--hc-border);
+  background: linear-gradient(180deg, var(--hc-primary) 0%, var(--hc-primary-700) 100%);
+  color: white !important;
+  text-decoration: none !important;
+  font-weight: 600;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.hc-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(138, 92, 255, 0.25);
+}
+
+.hc-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: var(--hc-primary-700);
+  color: white;
+  border: 1px solid var(--hc-border);
+  vertical-align: middle;
+}
+.hc-badge--pink { background: var(--hc-accent-600); }
+
+/* Tables */
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  border-color: var(--hc-border);
+}
+.md-typeset table thead th {
+  background: #1a1425;
+}
+
+/* Footer */
+.md-footer {
+  background: var(--hc-surface);
+  border-top: 1px solid var(--hc-border);
+}
+
+/* Search tweaks */
+.md-search__form {
+  background: #130f1a;
+  border: 1px solid var(--hc-border);
+}
